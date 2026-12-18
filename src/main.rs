@@ -1,4 +1,4 @@
-//! Voice.exp — Paso 1: escuchar el micrófono y mostrar en la terminal lo que
+//! Trakelie — Paso 1: escuchar el micrófono y mostrar en la terminal lo que
 //! dices, usando Whisper en local, y medir cuánto tarda (latencia).
 //!
 //! Cómo fluye el audio:
@@ -31,7 +31,7 @@ struct Opciones {
 }
 
 const AYUDA: &str = "\
-Voice.exp — Paso 1: voz a texto en vivo con Whisper
+Trakelie — Paso 1: voz a texto en vivo con Whisper
 
 Uso:
   cargo run --release -- [opciones]

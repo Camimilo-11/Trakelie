@@ -1,0 +1,7 @@
+# Lo que compila Cargo
+/target
+
+# Modelos de Whisper: pesan cientos de MB y GitHub rechaza archivos de más de
+# 100 MB. Cada quien los descarga (ver README).
+/models/*
+!/models/.gitkeep

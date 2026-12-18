@@ -1,0 +1,8 @@
+[package]
+name = "voice-exp"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cpal = "0.18.2"
+whisper-rs = "0.16.0"
